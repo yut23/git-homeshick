@@ -45,7 +45,7 @@
   ll = "log --pretty=tformat:\"%C(yellow)%h%C(auto)%d %C(reset)%s%C(blue bold) [%an]%C(reset)\" --decorate --numstat"
   ls1 = "log --pretty=tformat:\"%C(yellow)%h%C(auto)%d %C(reset)%s%C(blue bold) [%an]%C(reset)\" --decorate"
   lds = "log --pretty=tformat:\"%C(yellow)%h %C(green)%ad%C(auto)%d %C(reset)%s%C(blue bold) [%an]%C(reset)\" --decorate --date=short --graph"
-  ls = "log --pretty=tformat:\"%C(green)%h %C(yellow)[%ad]%C(auto)%d %C(reset)%s%C(blue bold) [%an]%C(reset)\" --decorate --date=relative"
+  ls = "log --pretty=format:\"%C(green)%h %C(yellow)[%ad]%C(auto)%d %C(reset)%s%C(blue bold) [%an]%C(reset)\" --decorate --date=relative"
   lc = "!f() { git ll \"${1:-HEAD}\"^..\"${1:-HEAD}\"; }; f"
   # no color
   lnc = "log --pretty=tformat:\"%h %s [%cn]\""
