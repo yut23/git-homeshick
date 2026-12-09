@@ -192,6 +192,8 @@
   xfuncname = "^[\t ]*(((internal|private|protected|public|static|final|override)[\t ]+)*function.*)$|^[\t ]*((((dynamic|final|internal|public)[\t ]+)?class|interface).*)$|^[\t ]*(package.*)$"
 [diff "dtb"]
   command = "f() { driver=$1; shift; if [ -x \"$driver\" ]; then \"$driver\" \"$@\"; else git diff --no-ext-diff --no-index \"$2\" \"$5\"; fi; return 0; }; f ~/bin/lib/dtx_diff_driver.sh"
+[diff "xxd"]
+  textconv = xxd
 
 [filter "lfs"]
   clean = git-lfs clean -- %f
